@@ -2,7 +2,6 @@
 title: "15 easy toddler snacks for busy days (no fuss, mostly no cooking)"
 subtitle: "Fifteen simple, toddler-safe snack ideas, a snack shelf setup and a 10-minute prep routine for the days when everything is happening at once."
 date: 2026-12-02
-draft: true
 category: Meals
 description: "15 easy toddler snacks for busy days: no-cook, 5-minute and make-ahead ideas, safe cutting tips by age and a simple snack prep routine."
 tags: [easy toddler snacks, toddler snack ideas, busy mom snacks, toddler meals, picky eater snacks, toddler snack prep, healthy toddler snacks]
@@ -104,13 +103,13 @@ Want a few quiet activities ready for waiting rooms, restaurants and car rides, 
 
 ## Shop the list
 
-- **[LunchBots small stainless steel kids bento box](https://www.amazon.com/dp/B07983SV7B?tag=creativedi03c-20):** A 4-section stainless box that keeps snacks separate and ready to go.
-- **[Stasher reusable silicone snack bag](https://www.amazon.com/dp/B06XPJT4CR?tag=creativedi03c-20):** A leak-resistant, reusable bag for dry snacks, cut fruit and muffins.
-- **[PandaEar reusable silicone food pouches](https://www.amazon.com/dp/B0C5LQ99X5?tag=creativedi03c-20):** Refillable pouches for yogurt, applesauce or oatmeal on the go.
-- **[KeaBabies silicone suction plates](https://www.amazon.com/dp/B0BZ7RSJRZ?tag=creativedi03c-20):** Divided plates that stay put on the table, set of 3.
-- **[WeeSprout glass cups with lids and straws](https://www.amazon.com/dp/B097QBQJYX?tag=creativedi03c-20):** Handy for chia yogurt cups and make-ahead snack jars.
-- **[TAORISH kids knife set with crinkle cutter](https://www.amazon.com/dp/B09M6841DS?tag=creativedi03c-20):** Kid-friendly tools so older toddlers can help prep soft foods, with an adult close by.
-- **[Eating the Alphabet by Lois Ehlert](https://www.amazon.com/dp/015201036X?tag=creativedi03c-20):** A colorful picture book of fruits and vegetables that gets little ones curious about what is on the plate.
+- **[LunchBots small stainless steel kids bento box](https://link.amazon/B0gDsu4IK):** A 4-section stainless box that keeps snacks separate and ready to go.
+- **[Stasher reusable silicone snack bag](https://link.amazon/B08J5qo72):** A leak-resistant, reusable bag for dry snacks, cut fruit and muffins.
+- **[PandaEar reusable silicone food pouches](https://link.amazon/B0fKJrLCB):** Refillable pouches for yogurt, applesauce or oatmeal on the go.
+- **[KeaBabies silicone suction plates](https://link.amazon/B09IKYTVf):** Divided plates that stay put on the table, set of 3.
+- **[WeeSprout glass cups with lids and straws](https://link.amazon/B0hSh73bj):** Handy for chia yogurt cups and make-ahead snack jars.
+- **[TAORISH kids knife set with crinkle cutter](https://link.amazon/B0b2sdjpk):** Kid-friendly tools so older toddlers can help prep soft foods, with an adult close by.
+- **[Eating the Alphabet by Lois Ehlert](https://link.amazon/B0gZOn1DW):** A colorful picture book of fruits and vegetables that gets little ones curious about what is on the plate.
 
 ## You do not need a perfect snack plate
 
