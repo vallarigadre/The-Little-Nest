@@ -35,9 +35,9 @@ There are plenty of sewn felt versions online, and they are lovely if you enjoy 
 
 **What you need:**
 
-- A binder with clear sheet protectors, such as [this binder that comes with 50 clear sheet protectors](https://www.amazon.com/dp/B0BYFV2GJB?tag=creativedi03c-20)
-- Felt in a few colors, like [this assorted pack of craft felt sheets](https://www.amazon.com/dp/B00O29VRNY?tag=creativedi03c-20)
-- Self-adhesive velcro dots, for example [these hook and loop coins with a dispenser](https://www.amazon.com/dp/B001JTL4PG?tag=creativedi03c-20)
+- A binder with clear sheet protectors, such as [this binder that comes with 50 clear sheet protectors](https://link.amazon/B0hYOkTsc)
+- Felt in a few colors, like [this assorted pack of craft felt sheets](https://link.amazon/B0668MaNv)
+- Self-adhesive velcro dots, for example [these hook and loop coins with a dispenser](https://link.amazon/B04LuyL2F)
 - A pencil, paper and scissors for you
 - Optional: a laminator, if you want printed pages that last
 
@@ -79,7 +79,7 @@ If your toddler loses interest quickly, that is normal. One page that works is b
 
 ## Make pages that last (and a few shortcuts)
 
-If you want a sturdier book, printing pages and laminating them gives you wipe-clean surfaces that handle toddler spills and crumbs. A basic home laminator like the [Amazon Basics 12-inch thermal laminator](https://www.amazon.com/dp/B08MR5F31K?tag=creativedi03c-20) works well, and you will need a pack of pouches, such as [these letter-size laminating pouches](https://www.amazon.com/dp/B00FORXKOC?tag=creativedi03c-20). A laminator is also handy for tot school, which makes it a good investment if you are already printing activities.
+If you want a sturdier book, printing pages and laminating them gives you wipe-clean surfaces that handle toddler spills and crumbs. A basic home laminator like the [Amazon Basics 12-inch thermal laminator](https://link.amazon/B05mVyxgR) works well, and you will need a pack of pouches, such as [these letter-size laminating pouches](https://link.amazon/B0hI0RJVx). A laminator is also handy for tot school, which makes it a good investment if you are already printing activities.
 
 A few time-saving tips:
 
@@ -100,7 +100,7 @@ Because busy books have small, removable parts, a few ground rules keep them saf
 - **Keep pieces big.** Anything small enough to fit through a toilet paper tube is a choking hazard for children under 3. Aim for large felt shapes and keep tiny buttons, beads and pom poms out of the book.
 - **Check the dots.** Velcro coins can peel. If a dot lifts at the edge, press it down or replace it, and look through the book now and then for loose ones.
 - **Skip strings and ribbons.** Pages with laces or ties are popular online, but long strings are a strangulation risk for little ones, so I would leave them out for toddlers.
-- **Mind markers and scissors.** If you want to add a drawing page, use washable markers such as [Crayola Ultra Clean washable markers](https://www.amazon.com/dp/B00IYDM7TW?tag=creativedi03c-20), which are labeled for ages 3 and up, so use them with close supervision. Keep scissors, including [Crayola safety scissors](https://www.amazon.com/dp/B077Y3M7KZ?tag=creativedi03c-20), for you or for an older child who is ready, with an adult close by.
+- **Mind markers and scissors.** If you want to add a drawing page, use washable markers such as [Crayola Ultra Clean washable markers](https://link.amazon/B00d9dkix), which are labeled for ages 3 and up, so use them with close supervision. Keep scissors, including [Crayola safety scissors](https://link.amazon/B06jcBGUy), for you or for an older child who is ready, with an adult close by.
 
 If you ever feel unsure about whether something is safe for your child's age, your pediatrician is a good person to ask.
 
@@ -120,20 +120,20 @@ Rotate pages every week or two. A page that has been away for a week feels brand
 
 ## If you'd rather buy a ready-made book
 
-Not everyone has an evening free to cut felt, and that is completely fine. A ready-made busy book is a sensible shortcut. Many of them are made for children 3 and up because of the small pieces, so read the age label carefully and keep it for an older toddler or preschooler. One example is the [Hadley Designs My First Busy Book](https://www.amazon.com/dp/B0DKZTSB3K?tag=creativedi03c-20), which is listed for ages 3 to 5. For a younger toddler, the DIY binder version lets you control the size of every piece, which is a real advantage.
+Not everyone has an evening free to cut felt, and that is completely fine. A ready-made busy book is a sensible shortcut. Many of them are made for children 3 and up because of the small pieces, so read the age label carefully and keep it for an older toddler or preschooler. One example is the [Hadley Designs My First Busy Book](https://link.amazon/B02kfVFrl), which is listed for ages 3 to 5. For a younger toddler, the DIY binder version lets you control the size of every piece, which is a real advantage.
 
 ## Shop the list
 
 Here is everything in one place:
 
-- [Binder with 50 clear sheet protectors](https://www.amazon.com/dp/B0BYFV2GJB?tag=creativedi03c-20): the base of your no-sew book
-- [Assorted craft felt sheets](https://www.amazon.com/dp/B00O29VRNY?tag=creativedi03c-20): for pages and big shapes
-- [Hook and loop coins with dispenser](https://www.amazon.com/dp/B001JTL4PG?tag=creativedi03c-20): the sticky velcro dots
-- [Amazon Basics 12-inch thermal laminator](https://www.amazon.com/dp/B08MR5F31K?tag=creativedi03c-20): for wipe-clean printed pages
-- [Letter-size laminating pouches](https://www.amazon.com/dp/B00FORXKOC?tag=creativedi03c-20): refills for the laminator
-- [Crayola Ultra Clean washable markers](https://www.amazon.com/dp/B00IYDM7TW?tag=creativedi03c-20): for a drawing page, ages 3 and up
-- [Crayola safety scissors](https://www.amazon.com/dp/B077Y3M7KZ?tag=creativedi03c-20): for older children who are ready, with supervision
-- [Hadley Designs My First Busy Book](https://www.amazon.com/dp/B0DKZTSB3K?tag=creativedi03c-20): a ready-made option for ages 3 to 5
+- [Binder with 50 clear sheet protectors](https://link.amazon/B0hYOkTsc): the base of your no-sew book
+- [Assorted craft felt sheets](https://link.amazon/B0668MaNv): for pages and big shapes
+- [Hook and loop coins with dispenser](https://link.amazon/B04LuyL2F): the sticky velcro dots
+- [Amazon Basics 12-inch thermal laminator](https://link.amazon/B05mVyxgR): for wipe-clean printed pages
+- [Letter-size laminating pouches](https://link.amazon/B0hI0RJVx): refills for the laminator
+- [Crayola Ultra Clean washable markers](https://link.amazon/B00d9dkix): for a drawing page, ages 3 and up
+- [Crayola safety scissors](https://link.amazon/B06jcBGUy): for older children who are ready, with supervision
+- [Hadley Designs My First Busy Book](https://link.amazon/B02kfVFrl): a ready-made option for ages 3 to 5
 
 ## A gentle note to finish
 

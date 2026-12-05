@@ -31,7 +31,7 @@ Sensory play is the secret weapon of indoor days. Toddlers can scoop, pour and d
 
 **4. Pom pom transfer.** Large pom poms, a muffin tin and a pair of chunky tongs. Sorting by color is a bonus.
 
-A dedicated [sensory bin with a lid](https://www.amazon.com/s?k=toddler+sensory+bin+with+lid) makes this kind of play easy to set up and quick to pack away, and a set of [sensory bin tools](https://www.amazon.com/s?k=sensory+bin+tools+scoops+tongs+toddler) covers scooping, pouring and grabbing in one go.
+A dedicated [sensory bin with a lid](https://link.amazon/B0iN6OWBI) makes this kind of play easy to set up and quick to pack away, and a set of [sensory bin tools](https://link.amazon/B0b35nXLz) covers scooping, pouring and grabbing in one go.
 
 ![A toddler's hands pouring water between small colorful cups in a shallow tray on a towel on the kitchen floor](/images/screen-free-activities-cold-days-2.jpg)
 
@@ -43,13 +43,13 @@ These are the quieter activities, perfect for when you need to cook dinner or an
 
 **6. Posting game.** Cut a slot in the lid of an oatmeal container and let them post jumbo craft sticks or large plastic coins through it.
 
-**7. Play dough with tools.** Cookie cutters, a small rolling pin and a plastic knife turn play dough into a whole morning. The [Play-Doh starter set](https://www.amazon.com/s?k=Play-Doh+toddler+starter+set) is a good place to begin.
+**7. Play dough with tools.** Cookie cutters, a small rolling pin and a plastic knife turn play dough into a whole morning. The [Play-Doh starter set](https://link.amazon/B0hK5MP8A) is a good place to begin.
 
-**8. Busy board.** A [toddler busy board](https://www.amazon.com/s?k=montessori+busy+board+toddler) with buckles, zips and latches is one of the best investments for long winters, and it doubles as a car or travel toy.
+**8. Busy board.** A [toddler busy board](https://link.amazon/B0eonIz9V) with buckles, zips and latches is one of the best investments for long winters, and it doubles as a car or travel toy.
 
 **9. Tape rescue.** Tape a few small toys to a tray or table with painter's tape and let your toddler peel them free.
 
-**10. Felt board stories.** Felt shapes stick to a felt board without glue. Toddlers love building faces, houses and animals. A [felt board story set](https://www.amazon.com/s?k=felt+board+story+set+toddler) is easy to bring out on any rainy day.
+**10. Felt board stories.** Felt shapes stick to a felt board without glue. Toddlers love building faces, houses and animals. A [felt board story set](https://link.amazon/B0icL7O1v) is easy to bring out on any rainy day.
 
 ## Movement games
 
@@ -63,7 +63,7 @@ Cold days do not have to mean still bodies. A little movement before lunch can m
 
 **14. Balloon keep-up.** Try to keep a balloon off the floor using hands, heads or a paper plate paddle. Supervise closely and put popped balloon pieces away right away.
 
-**15. Indoor climbing.** If you have the space, a foldable [Pikler triangle](https://www.amazon.com/s?k=pikler+triangle+foldable+toddler) lets toddlers climb, slide and build confidence safely inside.
+**15. Indoor climbing.** If you have the space, a foldable [Pikler triangle](https://link.amazon/B031OkFRo) lets toddlers climb, slide and build confidence safely inside.
 
 ## Quiet time and calm-down ideas
 
@@ -77,7 +77,7 @@ Late afternoon is the hardest stretch of a cold day. These help everyone slow do
 
 **19. Window watching.** Count the cars, birds or raindrops. Name the colors you see. Simple, calm and surprisingly absorbing.
 
-**20. Audio stories.** A screen-free [kids audio player](https://www.amazon.com/s?k=screen+free+audio+player+for+toddlers) with stories and songs gives you a breather without a screen.
+**20. Audio stories.** A screen-free [kids audio player](https://link.amazon/B07FFtfec) with stories and songs gives you a breather without a screen.
 
 ![A soft blanket fort in a lamp-lit living room with a basket of picture books, a flashlight and a small plush bunny inside](/images/screen-free-activities-cold-days-3.jpg)
 
@@ -97,13 +97,13 @@ Want these ideas ready to grab? My free activity cards turn them into 20 printab
 
 ## Shop the edit
 
-- [Toddler sensory bin with lid](https://www.amazon.com/s?k=toddler+sensory+bin+with+lid): set up, play and pack away in minutes.
-- [Sensory bin tools](https://www.amazon.com/s?k=sensory+bin+tools+scoops+tongs+toddler): scoops, tongs and funnels for every filler.
-- [Play-Doh toddler starter set](https://www.amazon.com/s?k=Play-Doh+toddler+starter+set): a whole morning of rolling and cutting.
-- [Montessori busy board](https://www.amazon.com/s?k=montessori+busy+board+toddler): buckles, zips and latches for busy hands.
-- [Felt board story set](https://www.amazon.com/s?k=felt+board+story+set+toddler): mess-free storytelling.
-- [Foldable Pikler triangle](https://www.amazon.com/s?k=pikler+triangle+foldable+toddler): indoor climbing for active toddlers.
-- [Screen-free audio player for toddlers](https://www.amazon.com/s?k=screen+free+audio+player+for+toddlers): stories and songs, no screen.
+- [Toddler sensory bin with lid](https://link.amazon/B0iN6OWBI): set up, play and pack away in minutes.
+- [Sensory bin tools](https://link.amazon/B0b35nXLz): scoops, tongs and funnels for every filler.
+- [Play-Doh toddler starter set](https://link.amazon/B0hK5MP8A): a whole morning of rolling and cutting.
+- [Montessori busy board](https://link.amazon/B0eonIz9V): buckles, zips and latches for busy hands.
+- [Felt board story set](https://link.amazon/B0icL7O1v): mess-free storytelling.
+- [Foldable Pikler triangle](https://link.amazon/B031OkFRo): indoor climbing for active toddlers.
+- [Screen-free audio player for toddlers](https://link.amazon/B07FFtfec): stories and songs, no screen.
 
 ## Your cold-day game plan
 
