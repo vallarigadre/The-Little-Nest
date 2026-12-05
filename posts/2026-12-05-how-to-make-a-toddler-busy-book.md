@@ -2,7 +2,6 @@
 title: "How to make a toddler busy book (an easy DIY, no sewing)"
 subtitle: "A simple, no-sew busy book you can build in one evening, with page ideas for 1, 2 and 3 year olds."
 date: 2026-12-05
-draft: true
 category: Play
 description: "How to make a toddler busy book at home with felt, velcro and a binder: no sewing, page ideas by age, safety tips and what to buy."
 tags: [toddler busy book, diy busy book, quiet book, screen-free play, travel activities for toddlers, no sew busy book]
