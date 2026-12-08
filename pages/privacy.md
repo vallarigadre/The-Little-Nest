@@ -3,7 +3,7 @@ title: Privacy policy
 description: "What information The Little Nest collects, how it is used, the cookies set by Amazon and advertising partners, and your choices."
 ---
 
-*Last updated: 25 November 2026*
+*Last updated: 8 December 2026*
 
 This policy explains what information The Little Nest (thelittlenest.blog) collects when you visit, how it is used and the choices you have. The Little Nest is written by Vallari, a mom of a toddler. If you have a question about anything here, please use the [contact page](/contact/).
 
@@ -17,6 +17,8 @@ This information is stored with our hosting provider, Cloudflare, and is never s
 ## Site statistics
 
 We count page views, how far readers scroll through a post, which product links are clicked and which site or app a visit came from (for example Pinterest or Threads). These counts are anonymous: we do not set cookies for them, and we do not store your IP address or anything that identifies you. We record only your general device type (phone or computer) and country.
+
+We also use **Google Analytics** to understand how readers find and use the site. Google Analytics sets cookies and collects information such as the pages you visit, how long you stay, your general location and the type of device and browser you use. Google processes this data under its own [privacy policy](https://policies.google.com/privacy). You can opt out with the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
 
 ## Cookies and third parties
 
