@@ -2,7 +2,6 @@
 title: "Gentle discipline for toddlers: what to say instead of no"
 subtitle: "Calm, simple phrases and boundaries that work for 1 to 4 year olds, without yelling, guilt or perfection."
 date: 2026-12-09
-draft: true
 category: Motherhood
 description: "Gentle discipline for toddlers: what to say instead of no, with phrases by age, calm responses to tantrums and a few cozy tools that help."
 tags: [gentle discipline, what to say instead of no, toddler tantrums, positive parenting, toddler boundaries, calm parenting]
