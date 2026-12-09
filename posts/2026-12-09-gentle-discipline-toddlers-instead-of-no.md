@@ -79,11 +79,11 @@ Some days, you will also need to take a breath yourself. It is completely okay t
 
 Stories are a lovely way to practice big feelings when everyone is calm, so the words are already familiar when the hard moments come. Read them at bedtime or on the couch, with no lesson attached, and let your toddler take the lead on what they notice. These are all board books or picture books suited to roughly ages 1 to 4, and most can be read in a few minutes.
 
-- **[Calm-Down Time](https://www.amazon.com/dp/1575423162?tag=creativedi03c-20)** is a short, simple board book about taking a breath and settling down, with very few words per page.
-- **[Hands Are Not for Hitting](https://www.amazon.com/dp/1575421127?tag=creativedi03c-20)** gives toddlers friendly ideas for what hands *can* do, which fits the "say what you want to see" idea perfectly.
-- **[The Feelings Book by Todd Parr](https://www.amazon.com/dp/0316012491?tag=creativedi03c-20)** uses bold, silly pictures to show that every feeling is okay.
-- **[Llama Llama Mad at Mama](https://www.amazon.com/dp/0670062405?tag=creativedi03c-20)** captures a grocery store meltdown in rhyme, which many parents find reassuring to read together.
-- **[How Is Daniel Feeling?](https://www.amazon.com/dp/1481438565?tag=creativedi03c-20)** is a gentle choice if your little one loves familiar friendly characters.
+- **[Calm-Down Time](https://link.amazon/B0bWYeECX)** is a short, simple board book about taking a breath and settling down, with very few words per page.
+- **[Hands Are Not for Hitting](https://link.amazon/B0erR7f85)** gives toddlers friendly ideas for what hands *can* do, which fits the "say what you want to see" idea perfectly.
+- **[The Feelings Book by Todd Parr](https://link.amazon/B0gPs7tS0)** uses bold, silly pictures to show that every feeling is okay.
+- **[Llama Llama Mad at Mama](https://link.amazon/B0gRIAw7f)** captures a grocery store meltdown in rhyme, which many parents find reassuring to read together.
+- **[How Is Daniel Feeling?](https://link.amazon/B0jdH1zQW)** is a gentle choice if your little one loves familiar friendly characters.
 
 ![A toddler's hand turning the page of a colorful feelings board book on a soft cushion](/images/gentle-discipline-toddlers-instead-of-no-2.jpg)
 
@@ -91,11 +91,11 @@ Stories are a lovely way to practice big feelings when everyone is calm, so the 
 
 You do not need any gadgets for gentle discipline, but a few simple things can make calm-down moments feel easier.
 
-**[A large, soft floor cushion](https://www.amazon.com/dp/B07VSF2HX8?tag=creativedi03c-20)** gives you a ready-made cozy spot for reading or snuggling, in the corner of a living room or bedroom. Choose one with a washable cover, because toddlers and snacks go together.
+**[A large, soft floor cushion](https://link.amazon/B02qXVETC)** gives you a ready-made cozy spot for reading or snuggling, in the corner of a living room or bedroom. Choose one with a washable cover, because toddlers and snacks go together.
 
-**[Fubbles no-spill bubble tumblers](https://www.amazon.com/dp/B01926896Y?tag=creativedi03c-20)** turn "take a deep breath" into a game. Blowing bubbles is a lovely way to practice slow, steady breathing when your child is calm, so it is familiar when they need it. Bubble solution is not for drinking, and little ones should always be supervised.
+**[Fubbles no-spill bubble tumblers](https://link.amazon/B0849jnmz)** turn "take a deep breath" into a game. Blowing bubbles is a lovely way to practice slow, steady breathing when your child is calm, so it is familiar when they need it. Bubble solution is not for drinking, and little ones should always be supervised.
 
-**[A wooden feelings chart](https://www.amazon.com/dp/B0DGNLH3H6?tag=creativedi03c-20)** can hang at your child's eye level. Two and three year olds enjoy pointing to the face that matches how they feel, which gives them a way to tell you without a big meltdown. Check that any small pieces or hardware are out of reach for younger toddlers.
+**[A wooden feelings chart](https://link.amazon/B0fiOEGpg)** can hang at your child's eye level. Two and three year olds enjoy pointing to the face that matches how they feel, which gives them a way to tell you without a big meltdown. Check that any small pieces or hardware are out of reach for younger toddlers.
 
 Would you like a few easy, quiet ideas to turn to when the energy is high and patience is low? My free activity cards give you 20 screen-free ideas you can reach for when you need a gentle redirect.
 
@@ -117,14 +117,14 @@ Predictable days make all of this easier, because toddlers push less when they k
 
 Everything mentioned above in one place, so you can pick just what feels useful for your family:
 
-- [Calm-Down Time board book](https://www.amazon.com/dp/1575423162?tag=creativedi03c-20)
-- [Hands Are Not for Hitting board book](https://www.amazon.com/dp/1575421127?tag=creativedi03c-20)
-- [The Feelings Book by Todd Parr](https://www.amazon.com/dp/0316012491?tag=creativedi03c-20)
-- [Llama Llama Mad at Mama](https://www.amazon.com/dp/0670062405?tag=creativedi03c-20)
-- [How Is Daniel Feeling?](https://www.amazon.com/dp/1481438565?tag=creativedi03c-20)
-- [Large soft floor cushion](https://www.amazon.com/dp/B07VSF2HX8?tag=creativedi03c-20)
-- [Fubbles no-spill bubble tumblers](https://www.amazon.com/dp/B01926896Y?tag=creativedi03c-20)
-- [Wooden feelings chart](https://www.amazon.com/dp/B0DGNLH3H6?tag=creativedi03c-20)
+- [Calm-Down Time board book](https://link.amazon/B0bWYeECX)
+- [Hands Are Not for Hitting board book](https://link.amazon/B0erR7f85)
+- [The Feelings Book by Todd Parr](https://link.amazon/B0gPs7tS0)
+- [Llama Llama Mad at Mama](https://link.amazon/B0gRIAw7f)
+- [How Is Daniel Feeling?](https://link.amazon/B0jdH1zQW)
+- [Large soft floor cushion](https://link.amazon/B02qXVETC)
+- [Fubbles no-spill bubble tumblers](https://link.amazon/B0849jnmz)
+- [Wooden feelings chart](https://link.amazon/B0fiOEGpg)
 
 You are doing a good job. Toddlers do not need a perfectly calm parent, just one who keeps coming back with warmth. Try one new phrase this week, and let that be enough.
 
