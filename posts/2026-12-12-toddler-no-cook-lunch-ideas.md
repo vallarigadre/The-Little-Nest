@@ -93,9 +93,9 @@ Whatever is on the plate, have your toddler sit down while eating, and stay clos
 
 You do not need any of this to feed a toddler well. But a few simple tools make packing faster, and a divided box often helps picky eaters because foods stay separate.
 
-A small stainless steel box like the [Bentgo Kids stainless steel leak-resistant lunch box](https://www.amazon.com/dp/B08FF5T8YJ?tag=creativedi03c-20) keeps sections tidy, and if you pack warm leftovers like pasta or rice, an [insulated kids food jar](https://www.amazon.com/dp/B0CBTYSDJC?tag=creativedi03c-20) keeps them warm until noon. On warmer days, slim [reusable ice packs](https://www.amazon.com/dp/B07P85XSD4?tag=creativedi03c-20) keep yogurt and cheese cold.
+A small stainless steel box like the [Bentgo Kids stainless steel leak-resistant lunch box](https://link.amazon/B00VJvlrl) keeps sections tidy, and if you pack warm leftovers like pasta or rice, an [insulated kids food jar](https://link.amazon/B0cU74Y48) keeps them warm until noon. On warmer days, slim [reusable ice packs](https://link.amazon/B08HlWkYm) keep yogurt and cheese cold.
 
-For cut-and-go prep, a set of [sandwich cutters with silicone cups](https://www.amazon.com/dp/B07YHJLY8C?tag=creativedi03c-20) turns plain bread and soft fruit into hearts and stars, and [reusable silicone snack bags](https://www.amazon.com/dp/B0BLFZ4MWZ?tag=creativedi03c-20) are perfect for crackers or cereal. Finally, an [open-style silicone training cup with a straw](https://www.amazon.com/dp/B08X8MT6JH?tag=creativedi03c-20) helps little ones practice drinking independently at lunch.
+For cut-and-go prep, a set of [sandwich cutters with silicone cups](https://link.amazon/B0aqANbYb) turns plain bread and soft fruit into hearts and stars, and [reusable silicone snack bags](https://link.amazon/B007QwtEa) are perfect for crackers or cereal. Finally, an [open-style silicone training cup with a straw](https://link.amazon/B0bvq01x8) helps little ones practice drinking independently at lunch.
 
 ## A 10-minute prep routine that saves the week
 
@@ -113,12 +113,12 @@ Once lunch is packed and eaten, the afternoon stretch is where a little gentle s
 
 ## Shop the list
 
-- **[Bentgo Kids stainless steel leak-resistant lunch box](https://www.amazon.com/dp/B08FF5T8YJ?tag=creativedi03c-20):** A three-compartment stainless box that keeps foods separate.
-- **[Insulated kids thermo food jar](https://www.amazon.com/dp/B0CBTYSDJC?tag=creativedi03c-20):** A wide-mouth jar for warm leftovers like pasta, rice or soup.
-- **[Reusable slim ice packs for lunch boxes](https://www.amazon.com/dp/B07P85XSD4?tag=creativedi03c-20):** A three-pack of slim, reusable packs that fit small boxes.
-- **[Sandwich cutters with reusable silicone cups](https://www.amazon.com/dp/B07YHJLY8C?tag=creativedi03c-20):** Fun shapes for bread, cheese and soft fruit.
-- **[WeeSprout reusable silicone snack bags](https://www.amazon.com/dp/B0BLFZ4MWZ?tag=creativedi03c-20):** Self-standing bags for crackers, cereal and cut fruit.
-- **[Olababy silicone training cup with straw](https://www.amazon.com/dp/B08X8MT6JH?tag=creativedi03c-20):** A soft silicone cup for practicing independent sips.
+- **[Bentgo Kids stainless steel leak-resistant lunch box](https://link.amazon/B00VJvlrl):** A three-compartment stainless box that keeps foods separate.
+- **[Insulated kids thermo food jar](https://link.amazon/B0cU74Y48):** A wide-mouth jar for warm leftovers like pasta, rice or soup.
+- **[Reusable slim ice packs for lunch boxes](https://link.amazon/B08HlWkYm):** A three-pack of slim, reusable packs that fit small boxes.
+- **[Sandwich cutters with reusable silicone cups](https://link.amazon/B0aqANbYb):** Fun shapes for bread, cheese and soft fruit.
+- **[WeeSprout reusable silicone snack bags](https://link.amazon/B007QwtEa):** Self-standing bags for crackers, cereal and cut fruit.
+- **[Olababy silicone training cup with straw](https://link.amazon/B0bvq01x8):** A soft silicone cup for practicing independent sips.
 
 ## You do not need a perfect lunch box
 
