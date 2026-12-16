@@ -2,7 +2,6 @@
 title: "January tot school themes: 4 cozy winter weeks for toddlers"
 subtitle: "One gentle theme a week, fifteen calm minutes a day, and a soft restart after the holidays."
 date: 2026-12-16
-draft: true
 category: Tot School
 description: "Four cozy January tot school themes for toddlers: snow, winter animals, mittens and a cozy home week, with simple daily activities and age tweaks."
 tags: [january tot school, winter tot school themes, toddler winter activities, tot school at home, montessori winter, screen-free toddler activities]
