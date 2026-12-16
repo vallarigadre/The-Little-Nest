@@ -35,7 +35,7 @@ A quick safety note: small pieces such as pom poms, cotton balls, beads and butt
 
 Even if you do not live somewhere snowy, snow is a fascinating idea for toddlers: cold, white and soft. This week is all about white, cold and melting.
 
-- **Read and talk.** Read a snowy board book like [Snowballs by Lois Ehlert](https://www.amazon.com/dp/B013J957UQ?tag=creativedi03c-20) and talk about what you see: round, white, cold, soft.
+- **Read and talk.** Read a snowy board book like [Snowballs by Lois Ehlert](https://link.amazon/B0gbGhYNP) and talk about what you see: round, white, cold, soft.
 - **Sensory.** Fill a shallow tub with real snow if you have it (bring it inside on a towel), or use a bin of soft white fabric scraps or a wide tray of flour for a no-fuss "snow" (supervise so it stays out of mouths). Add a scoop and let them explore. Ice cubes are a choking hazard for young toddlers, so stick to snow or one large block of ice, closely supervised.
 - **Fine motor.** Tear white paper into small pieces and glue them onto blue paper to make snowflakes or a snowy hill. Tearing is great hand work for 2 and 3 year olds.
 - **Match and sort.** Cut white paper circles in three sizes and line them up from big to small, like snowballs.
@@ -49,10 +49,10 @@ Even if you do not live somewhere snowy, snow is a fascinating idea for toddlers
 
 Polar bears, penguins and sleepy bears are all toddler-friendly, and animals are one of the easiest themes to repeat in small ways all week.
 
-- **Read and talk.** Read [Bear Snores On](https://www.amazon.com/dp/B00SCSLHCW?tag=creativedi03c-20), a cozy rhyming story about a sleeping bear, and talk about who is warm and who is asleep.
-- **Play.** A single sturdy animal is plenty. A [Holztiger polar bear](https://www.amazon.com/dp/B000V3QD0M?tag=creativedi03c-20) can live in a cardboard box "cave" or walk across a white towel "ice."
+- **Read and talk.** Read [Bear Snores On](https://link.amazon/B0eWw1oOX), a cozy rhyming story about a sleeping bear, and talk about who is warm and who is asleep.
+- **Play.** A single sturdy animal is plenty. A [Holztiger polar bear](https://link.amazon/B06fvDqyZ) can live in a cardboard box "cave" or walk across a white towel "ice."
 - **Sorting.** Make two paper homes: one cold and snowy, one warm and cozy. Ask your toddler to place a toy animal in each, or just talk about where bears sleep.
-- **Puzzle.** For 3 year olds, a floor puzzle is a lovely quiet activity. The [Tot Dojo 48-piece Arctic animals floor puzzle](https://www.amazon.com/dp/B0FQYB2JTQ?tag=creativedi03c-20) is a jumbo format, so check the age label before you buy.
+- **Puzzle.** For 3 year olds, a floor puzzle is a lovely quiet activity. The [Tot Dojo 48-piece Arctic animals floor puzzle](https://link.amazon/B0bXb4CYH) is a jumbo format, so check the age label before you buy.
 - **Move and sing.** Waddle like a penguin, stomp like a bear, then curl up small for a "hibernation" nap on the rug.
 
 **By age:** For 12 to 18 months, one animal and one book is plenty. For 2 year olds, add the two-homes sorting game. For 3 year olds, add a favorite animal fact or a short pretend story.
@@ -61,8 +61,8 @@ Polar bears, penguins and sleepy bears are all toddler-friendly, and animals are
 
 Toddlers are fascinated by dressing themselves, and winter clothes are a perfect practice ground. This week blends life skills with early matching and pairing.
 
-- **Read and talk.** Read a classic like [The Mitten oversized board book](https://www.amazon.com/dp/0399169814?tag=creativedi03c-20) and let your toddler guess which animal squeezes in next.
-- **Match.** Cut pairs of mittens from felt or paper in different colors and mix them up. Your toddler finds the pairs. A [felt matching game](https://www.amazon.com/dp/B0DPV53WTF?tag=creativedi03c-20) gives you a ready-made version, with pieces to supervise for under 3.
+- **Read and talk.** Read a classic like [The Mitten oversized board book](https://link.amazon/B08zBl8HA) and let your toddler guess which animal squeezes in next.
+- **Match.** Cut pairs of mittens from felt or paper in different colors and mix them up. Your toddler finds the pairs. A [felt matching game](https://link.amazon/B0euUvMMN) gives you a ready-made version, with pieces to supervise for under 3.
 - **Practical life.** Practice putting on and taking off a hat or a pair of loose mittens. Praise the trying, not the result.
 - **Sort laundry.** Ask your toddler to match real socks or mittens from a basket, which is a real job that feels important.
 - **Art.** Trace around your toddler's hand on paper, then let them decorate "their mitten" with stickers or crayons.
@@ -77,7 +77,7 @@ Want this all ready to go? My free Tot School Weekly Planner gives you one theme
 
 By the last week of January, many of us are craving slow, soft days. This is a theme about warm drinks, quiet corners and watching the outdoors from inside.
 
-- **Bird watching.** Stick a [window bird feeder](https://www.amazon.com/dp/B078Z7VTCF?tag=creativedi03c-20) to a low window and watch who visits. It makes a calm, daily "job" for a toddler: checking if the birds came. Wash hands after touching feeders or seed.
+- **Bird watching.** Stick a [window bird feeder](https://link.amazon/B08IBcm1g) to a low window and watch who visits. It makes a calm, daily "job" for a toddler: checking if the birds came. Wash hands after touching feeders or seed.
 - **Pretend cocoa.** Set out two small cups and a pitcher of water. Let your toddler "pour cocoa" for a stuffed animal and take turns. It is real pouring practice with no mess if you keep a towel nearby.
 - **Pajama and reading day.** Build a pillow nook, bring in three books and read by lamplight. This is tot school too.
 - **Warm and cold.** Place a bowl of cool water and a bowl of lukewarm (never hot) water on a tray and let your toddler feel the difference.
@@ -112,13 +112,13 @@ A few reminders for when January feels long:
 
 Everything mentioned above in one place, so you can pick just what feels useful for your family:
 
-- [Snowballs by Lois Ehlert board book](https://www.amazon.com/dp/B013J957UQ?tag=creativedi03c-20)
-- [Bear Snores On board book](https://www.amazon.com/dp/B00SCSLHCW?tag=creativedi03c-20)
-- [Holztiger polar bear](https://www.amazon.com/dp/B000V3QD0M?tag=creativedi03c-20)
-- [Tot Dojo Arctic animals floor puzzle](https://www.amazon.com/dp/B0FQYB2JTQ?tag=creativedi03c-20)
-- [The Mitten oversized board book](https://www.amazon.com/dp/0399169814?tag=creativedi03c-20)
-- [Felt matching game for ages 2 to 4](https://www.amazon.com/dp/B0DPV53WTF?tag=creativedi03c-20)
-- [Window bird feeder](https://www.amazon.com/dp/B078Z7VTCF?tag=creativedi03c-20)
+- [Snowballs by Lois Ehlert board book](https://link.amazon/B0gbGhYNP)
+- [Bear Snores On board book](https://link.amazon/B0eWw1oOX)
+- [Holztiger polar bear](https://link.amazon/B06fvDqyZ)
+- [Tot Dojo Arctic animals floor puzzle](https://link.amazon/B0bXb4CYH)
+- [The Mitten oversized board book](https://link.amazon/B08zBl8HA)
+- [Felt matching game for ages 2 to 4](https://link.amazon/B0euUvMMN)
+- [Window bird feeder](https://link.amazon/B08IBcm1g)
 
 ## One last thing
 
