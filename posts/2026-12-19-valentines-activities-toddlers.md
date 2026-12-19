@@ -2,7 +2,6 @@
 title: "Valentine's Day activities for toddlers: simple heart crafts and play"
 subtitle: "Gentle, low-prep ideas about love, kindness and cozy time together, all doable in 15 minutes or less."
 date: 2026-12-19
-draft: true
 category: Play
 description: "Easy Valentine's Day activities for toddlers: heart crafts, sensory play and kindness ideas, with age tweaks, safety notes and a sample week."
 tags: [valentine's day toddlers, toddler heart crafts, valentine's activities, screen-free toddler activities, toddler crafts, montessori valentine's]
