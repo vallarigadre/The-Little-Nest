@@ -33,8 +33,8 @@ A few ground rules that keep the season light:
 
 You only need paper and a pair of scissors to cut some big hearts ahead of time. Cut them from cardstock, an old cereal box or even a paper bag. Bigger is easier for small hands.
 
-- **Finger-paint hearts.** Offer a few dollops of washable paint on a paper heart and let your toddler swirl it around. A set like [Crayola Washable Finger Paints](https://www.amazon.com/dp/B074CJJ732?tag=creativedi03c-20) in red, pink and white is a classic. If you want to keep the table cleaner, the [Crayola Mess Free Finger Painting Station](https://www.amazon.com/dp/B085WPHQN4?tag=creativedi03c-20) is a handy option.
-- **Chunky crayon scribbles.** Tape a big heart to the table so it does not slide, and offer a few fat crayons. [Melissa & Doug Jumbo Triangular Crayons](https://www.amazon.com/dp/B000MRGWRQ?tag=creativedi03c-20) are easy for small fists to hold, and the non-roll shape means fewer crayons on the floor.
+- **Finger-paint hearts.** Offer a few dollops of washable paint on a paper heart and let your toddler swirl it around. A set like [Crayola Washable Finger Paints](https://link.amazon/B0eyoo0Ts) in red, pink and white is a classic. If you want to keep the table cleaner, the [Crayola Mess Free Finger Painting Station](https://link.amazon/B0hZwpMrF) is a handy option.
+- **Chunky crayon scribbles.** Tape a big heart to the table so it does not slide, and offer a few fat crayons. [Melissa & Doug Jumbo Triangular Crayons](https://link.amazon/B0h59aCQN) are easy for small fists to hold, and the non-roll shape means fewer crayons on the floor.
 - **Torn paper collage.** Tearing paper is wonderful hand work for 2 and 3 year olds. Tear red and pink paper into pieces, brush a little glue stick on a heart and let them stick the bits down.
 - **Heart "stained glass."** Tape clear contact paper sticky side out on a window. Let your toddler press on tissue paper scraps (large pieces only) and enjoy the colors when the sun comes through.
 - **Handprint or footprint hearts.** A handprint on paper, turned into a heart for a grandparent, makes a keepsake without much effort. Do this one with a wipe in hand.
@@ -48,8 +48,8 @@ Hearts are just another shape to explore, and toddlers love repeating the same s
 - **Heart hunt.** Hide paper hearts around one room and let your toddler find and collect them in a basket. Hide them in easy spots for 1 year olds and trickier ones for 3 year olds.
 - **Matching and sorting.** Cut hearts in two or three colors and sort them into bowls. Count them out loud for older toddlers.
 - **Heart-shaped sensory tray.** Fill a shallow tray with a scoop of dry rice or oats, plus a few large paper hearts to bury and find. Supervise so it stays out of mouths, and skip small loose items for under 3s.
-- **Bendy sticks.** For 3 year olds, [Wikki Stix for Doodlers](https://www.amazon.com/dp/B00TF7ZZM2?tag=creativedi03c-20) can be bent into hearts on a tray. They are labeled for ages 3 and up, so save these for your older toddler.
-- **Jumbo tweezers transfer.** Let a 3 year old use [jumbo tweezers](https://www.amazon.com/dp/B00361NV88?tag=creativedi03c-20) to move large paper hearts or soft pieces from one bowl to another. It is a lovely fine motor exercise. Check the age label first, and supervise.
+- **Bendy sticks.** For 3 year olds, [Wikki Stix for Doodlers](https://link.amazon/B0bvtKL5r) can be bent into hearts on a tray. They are labeled for ages 3 and up, so save these for your older toddler.
+- **Jumbo tweezers transfer.** Let a 3 year old use [jumbo tweezers](https://link.amazon/B0e5coYET) to move large paper hearts or soft pieces from one bowl to another. It is a lovely fine motor exercise. Check the age label first, and supervise.
 - **Dance and hug game.** Play a favorite song, dance together and freeze when the music stops for a big hug. Gross motor and connection in one.
 
 ## Kindness and love activities
@@ -59,7 +59,7 @@ This is the part that makes Valentine's Day meaningful for little ones. Keep the
 - **Make a card for someone.** Even a scribble on a folded paper heart counts. Mail it, or hand-deliver it to a neighbor.
 - **Name the people we love.** Cut out a few paper hearts and say one name per heart. Your toddler can point to photos of each person on the fridge.
 - **"Hugs and kisses" practice.** Gentle touch, asking before hugging a friend, and saying "I love you" are all good things to model this month.
-- **Read about love and friendship.** Snuggle up with [I Love You Through and Through](https://www.amazon.com/dp/0545109531?tag=creativedi03c-20) for a warm bedtime read, [Hug by Jez Alborough](https://www.amazon.com/dp/B005K5NNP4?tag=creativedi03c-20) in the lap-size board book for 1 and 2 year olds who love saying one word over and over, or [Little Blue Truck's Valentine](https://www.amazon.com/dp/0358272440?tag=creativedi03c-20) for a sweet story about friendship that works for 2 to 4 year olds.
+- **Read about love and friendship.** Snuggle up with [I Love You Through and Through](https://link.amazon/B00T6qpQT) for a warm bedtime read, [Hug by Jez Alborough](https://link.amazon/B0863QrqY) in the lap-size board book for 1 and 2 year olds who love saying one word over and over, or [Little Blue Truck's Valentine](https://link.amazon/B0bjLBZxq) for a sweet story about friendship that works for 2 to 4 year olds.
 - **Classroom or playgroup valentines.** If your toddler is in a program that exchanges cards, keep it easy: a stamped or scribbled paper heart plus a name is plenty.
 
 ![A cozy corner with a stack of toddler books, a small pillow and a paper heart garland on a linen blanket](/images/valentines-activities-toddlers-3.jpg)
@@ -105,14 +105,14 @@ Want these ideas ready to grab? My free activity cards turn easy screen-free ide
 
 Here are the products mentioned above, all in one place:
 
-- [Crayola Washable Finger Paints](https://www.amazon.com/dp/B074CJJ732?tag=creativedi03c-20): washable paint for heart painting, labeled for toddlers.
-- [Crayola Mess Free Finger Painting Station](https://www.amazon.com/dp/B085WPHQN4?tag=creativedi03c-20): a tidier way to try finger painting.
-- [Melissa & Doug Jumbo Triangular Crayons](https://www.amazon.com/dp/B000MRGWRQ?tag=creativedi03c-20): chunky, non-roll crayons for little fists.
-- [Wikki Stix for Doodlers](https://www.amazon.com/dp/B00TF7ZZM2?tag=creativedi03c-20): bendable sticks for 3 year olds and up.
-- [Jumbo tweezers](https://www.amazon.com/dp/B00361NV88?tag=creativedi03c-20): fine motor transfer play for older toddlers, with supervision.
-- [I Love You Through and Through](https://www.amazon.com/dp/0545109531?tag=creativedi03c-20): a warm bedtime read about love.
-- [Hug by Jez Alborough lap-size board book](https://www.amazon.com/dp/B005K5NNP4?tag=creativedi03c-20): a simple story for 1 and 2 year olds.
-- [Little Blue Truck's Valentine](https://www.amazon.com/dp/0358272440?tag=creativedi03c-20): a friendship story for 2 to 4 year olds.
+- [Crayola Washable Finger Paints](https://link.amazon/B0eyoo0Ts): washable paint for heart painting, labeled for toddlers.
+- [Crayola Mess Free Finger Painting Station](https://link.amazon/B0hZwpMrF): a tidier way to try finger painting.
+- [Melissa & Doug Jumbo Triangular Crayons](https://link.amazon/B0h59aCQN): chunky, non-roll crayons for little fists.
+- [Wikki Stix for Doodlers](https://link.amazon/B0bvtKL5r): bendable sticks for 3 year olds and up.
+- [Jumbo tweezers](https://link.amazon/B0e5coYET): fine motor transfer play for older toddlers, with supervision.
+- [I Love You Through and Through](https://link.amazon/B00T6qpQT): a warm bedtime read about love.
+- [Hug by Jez Alborough lap-size board book](https://link.amazon/B0863QrqY): a simple story for 1 and 2 year olds.
+- [Little Blue Truck's Valentine](https://link.amazon/B0bjLBZxq): a friendship story for 2 to 4 year olds.
 
 ## A gentle little Valentine's season
 
