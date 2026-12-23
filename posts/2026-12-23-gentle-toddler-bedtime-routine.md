@@ -2,7 +2,6 @@
 title: "A gentle toddler bedtime routine that actually sticks"
 subtitle: "A calm, flexible evening rhythm for 1 to 4 year olds, built on a few predictable steps, a cozy room and a lot of patience."
 date: 2026-12-23
-draft: true
 category: Motherhood
 description: "A gentle toddler bedtime routine that actually sticks: a simple 5-step flow, a visual chart, a cozy sleep space and tips for bedtime stalling."
 tags: [toddler bedtime routine, bedtime routine chart, toddler sleep, calm evenings, gentle parenting, bedtime books]
