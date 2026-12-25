@@ -46,16 +46,16 @@ Write down your own version and keep it the same each night. If a step starts ca
 
 A visual routine is a row of simple pictures showing the steps. Toddlers love pointing to "what's next," and it gives you a way to say "let's check our chart" instead of repeating yourself. The chart becomes the one in charge, not you.
 
-You can make one with drawings or printed photos, or use a ready-made board like this [wooden bedtime routine chart for toddlers](https://www.amazon.com/dp/B0FHPH7VTJ?tag=creativedi03c-20). Small cards and pieces can be a choking hazard for children under 3, so check the age label, keep pieces out of reach of little ones who mouth things and supervise closely. For a 1 year old, two or three large pictures are enough.
+You can make one with drawings or printed photos, or use a ready-made board like this [wooden bedtime routine chart for toddlers](https://link.amazon/B07S6UgFt). Small cards and pieces can be a choking hazard for children under 3, so check the age label, keep pieces out of reach of little ones who mouth things and supervise closely. For a 1 year old, two or three large pictures are enough.
 
 ## Set up a cozy, sleep-friendly room
 
 A few small changes can make the room feel calm without turning it into a project.
 
-- **Dim the lights early.** About 30 minutes before bed, switch off the overhead light and use a soft lamp. A [silicone tap night lamp for kids](https://www.amazon.com/dp/B09DSR2LF8?tag=creativedi03c-20) gives a gentle glow, and many have a timer. Keep any charging cable out of your child's reach.
-- **Dress for sleep.** Snug-fitting sleepwear is the safer choice for toddlers, so look for pajamas labeled as snug fit, like these [bamboo viscose toddler pajamas](https://www.amazon.com/dp/B0D3LLX9GF?tag=creativedi03c-20).
-- **Skip loose blankets for younger toddlers.** A wearable blanket such as a [cotton toddler sleep sack with legs](https://www.amazon.com/dp/B09KZPXJS6?tag=creativedi03c-20) keeps little ones warm without loose bedding, and the legs make it easier for walkers. Check the size and weight guidance on the label, and ask your pediatrician if you are unsure when to transition to a blanket.
-- **Consider gentle background sound.** Some toddlers sleep more peacefully with soft white noise, and a [portable sound machine](https://www.amazon.com/dp/B0DT6ZPT5X?tag=creativedi03c-20) is easy to take to Grandma's house. Keep it at a low volume, place it across the room rather than beside the bed and keep cords out of reach.
+- **Dim the lights early.** About 30 minutes before bed, switch off the overhead light and use a soft lamp. A [silicone tap night lamp for kids](https://link.amazon/B0iyY2Kxb) gives a gentle glow, and many have a timer. Keep any charging cable out of your child's reach.
+- **Dress for sleep.** Snug-fitting sleepwear is the safer choice for toddlers, so look for pajamas labeled as snug fit, like these [bamboo viscose toddler pajamas](https://link.amazon/B0bZSxmtn).
+- **Skip loose blankets for younger toddlers.** A wearable blanket such as a [cotton toddler sleep sack with legs](https://link.amazon/B0hd6kIbF) keeps little ones warm without loose bedding, and the legs make it easier for walkers. Check the size and weight guidance on the label, and ask your pediatrician if you are unsure when to transition to a blanket.
+- **Consider gentle background sound.** Some toddlers sleep more peacefully with soft white noise, and a [portable sound machine](https://link.amazon/B09WUL8J2) is easy to take to Grandma's house. Keep it at a low volume, place it across the room rather than beside the bed and keep cords out of reach.
 
 You don't need all of this. If your toddler already sleeps well, leave things alone.
 
@@ -86,9 +86,9 @@ If you skip the bath, the routine takes about 20 minutes. On busy or travel nigh
 
 Reading is the heart of most bedtime routines. Choose quiet, rhythmic stories with soft pictures, and pick the same two or three on repeat, because toddlers find comfort in the familiar. Some gentle favorites:
 
-- **[Goodnight Moon](https://www.amazon.com/dp/B00P4U444Y?tag=creativedi03c-20)** is a classic for a reason. The slow "goodnight to everything" rhythm is made for sleepy eyes.
-- **[The Going to Bed Book](https://www.amazon.com/dp/0671449028?tag=creativedi03c-20)** by Sandra Boynton follows a silly group of animals through a bath, pajamas and bed, so it mirrors your own routine.
-- **[Llama Llama Red Pajama](https://www.amazon.com/dp/0451474570?tag=creativedi03c-20)** is a good pick for toddlers who call out after lights out, because it gently shows that a parent will come back.
+- **[Goodnight Moon](https://link.amazon/B04c8svLe)** is a classic for a reason. The slow "goodnight to everything" rhythm is made for sleepy eyes.
+- **[The Going to Bed Book](https://link.amazon/B08X60lMb)** by Sandra Boynton follows a silly group of animals through a bath, pajamas and bed, so it mirrors your own routine.
+- **[Llama Llama Red Pajama](https://link.amazon/B0cDizZyj)** is a good pick for toddlers who call out after lights out, because it gently shows that a parent will come back.
 
 Choose board books for 1 and 2 year olds, since little hands tend to turn pages roughly. Keep the lights low and stop at a set number of books, so the routine has a clear ending.
 
@@ -114,14 +114,14 @@ If you would like a few quiet, calm activities ready for the hour before your ro
 
 Here are all the picks from this post in one place. You only need one or two to start:
 
-- [Wooden bedtime routine chart for toddlers](https://www.amazon.com/dp/B0FHPH7VTJ?tag=creativedi03c-20)
-- [Silicone tap night lamp for kids](https://www.amazon.com/dp/B09DSR2LF8?tag=creativedi03c-20)
-- [Bamboo viscose toddler pajamas](https://www.amazon.com/dp/B0D3LLX9GF?tag=creativedi03c-20)
-- [Cotton toddler sleep sack with legs](https://www.amazon.com/dp/B09KZPXJS6?tag=creativedi03c-20)
-- [Portable sound machine](https://www.amazon.com/dp/B0DT6ZPT5X?tag=creativedi03c-20)
-- [Goodnight Moon](https://www.amazon.com/dp/B00P4U444Y?tag=creativedi03c-20)
-- [The Going to Bed Book](https://www.amazon.com/dp/0671449028?tag=creativedi03c-20)
-- [Llama Llama Red Pajama](https://www.amazon.com/dp/0451474570?tag=creativedi03c-20)
+- [Wooden bedtime routine chart for toddlers](https://link.amazon/B07S6UgFt)
+- [Silicone tap night lamp for kids](https://link.amazon/B0iyY2Kxb)
+- [Bamboo viscose toddler pajamas](https://link.amazon/B0bZSxmtn)
+- [Cotton toddler sleep sack with legs](https://link.amazon/B0hd6kIbF)
+- [Portable sound machine](https://link.amazon/B09WUL8J2)
+- [Goodnight Moon](https://link.amazon/B04c8svLe)
+- [The Going to Bed Book](https://link.amazon/B08X60lMb)
+- [Llama Llama Red Pajama](https://link.amazon/B0cDizZyj)
 
 ## One more thing before you go
 
