@@ -75,22 +75,23 @@ async function getItems(token, batch, info) {
 // Short SiteStripe links (link.amazon, amzn.to, a.co) hide the ASIN: follow their redirect once and
 // remember the answer, so every new post's "Shop the list" gets its photos without anyone typing ASINs.
 const SHORT = /^https:\/\/(link\.amazon|amzn\.to|a\.co)\/[A-Za-z0-9\/_-]{3,40}$/;
-async function resolveShort(db, link) {
+async function resolveShort(db, link, trace) {
   if (db) {
     await db.prepare(`CREATE TABLE IF NOT EXISTS shortlinks (link TEXT PRIMARY KEY, asin TEXT, fetched INTEGER NOT NULL)`).run();
     const row = await db.prepare(`SELECT asin, fetched FROM shortlinks WHERE link = ?`).bind(link).first();
-    if (row && (row.asin || Date.now() - row.fetched < MISS_MS)) return row.asin || "";
+    if (row && row.asin) return row.asin;
   }
   let url = link, asin = "";
   for (let hop = 0; hop < 4 && !asin; hop++) {
     const r = await fetch(url, { method: "GET", redirect: "manual", headers: { "user-agent": "Mozilla/5.0 (compatible; TheLittleNest/1.0)" } });
     const loc = r.headers.get("location") || "";
+    if (trace) trace.push(r.status + " " + url.slice(0, 60) + " -> " + loc.slice(0, 160));
     const m = (loc || url).match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})/);
     if (m) asin = m[1];
     if (!loc) break;
     url = new URL(loc, url).toString();
   }
-  if (db) await db.prepare(`INSERT OR REPLACE INTO shortlinks (link, asin, fetched) VALUES (?, ?, ?)`).bind(link, asin, Date.now()).run();
+  if (db && asin) await db.prepare(`INSERT OR REPLACE INTO shortlinks (link, asin, fetched) VALUES (?, ?, ?)`).bind(link, asin, Date.now()).run();
   return asin;
 }
 
@@ -99,9 +100,9 @@ export async function onRequestGet({ request, env }) {
   const debug = url.searchParams.get("debug") === "1";
   // links=: short links whose ASIN the page doesn't know; the answer's "links" maps each link to its ASIN.
   const links = [...new Set((url.searchParams.get("links") || "").split(",").map((s) => s.trim()).filter((l) => SHORT.test(l)))].slice(0, 20);
-  const linkAsin = {};
+  const linkAsin = {}, trace = url.searchParams.get("debug") === "1" ? [] : null;
   for (const l of links) {
-    try { const a = await resolveShort(env.DB, l); if (a) linkAsin[l] = a; } catch (e) { console.error("short link", l, e); }
+    try { const a = await resolveShort(env.DB, l, trace); if (a) linkAsin[l] = a; } catch (e) { if (trace) trace.push("error " + String(e).slice(0, 200)); console.error("short link", l, e); }
   }
   const asins0 = [...new Set((url.searchParams.get("asins") || "").split(",").map((s) => s.trim().toUpperCase()).filter((a) => ASIN.test(a)))];
   const asins = [...new Set([...asins0, ...Object.values(linkAsin)])].slice(0, 40);
@@ -154,7 +155,7 @@ export async function onRequestGet({ request, env }) {
     console.error("covers failed", e);
   }
   if (links.length) { for (const [l, a] of Object.entries(linkAsin)) if (out[a]) out["link:" + l] = out[a]; }
-  const body = debug ? { covers: out, links: linkAsin, info } : out;
+  const body = debug ? { covers: out, links: linkAsin, trace, info } : out;
   return new Response(JSON.stringify(body), {
     headers: { "Content-Type": "application/json", "Cache-Control": debug ? "no-store" : "public, max-age=3600" },
   });
