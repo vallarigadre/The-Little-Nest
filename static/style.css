@@ -308,3 +308,23 @@ h1, h2, h3 { font-family: var(--head); font-weight: 400; line-height: 1.15; lett
 .contact-form button:hover { background: var(--peach-deep); }
 .contact-form__error { color: var(--peach-deep); margin: 0; }
 .contact-form__hp { position: absolute; left: -9999px; }
+
+/* Shop the list: product cards with the official Amazon photo */
+.picks { list-style: none; margin: 1.4rem 0 2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: .9rem; }
+.prose .picks li, .picks li { margin: 0; padding: 0; }
+.pick { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.pick__img { position: relative; display: block; aspect-ratio: 1 / 1; background: #fff; text-decoration: none; border-bottom: 1px solid var(--line); overflow: hidden; }
+.pick__img img, .prose .pick__img img { position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); max-width: none; object-fit: contain; margin: 0; border-radius: 0; box-shadow: none; }
+.pick__ph { position: absolute; inset: 14px; width: auto; height: auto; display: grid; place-items: center; padding: 1rem; background: var(--oat); color: var(--soft); font: 400 .95rem/1.35 var(--type, inherit); text-align: center; border-radius: 6px; }
+.pick__img--photo { background: #fff; }
+.pick__body { display: flex; flex-direction: column; gap: .35rem; padding: .9rem 1rem 1rem; flex: 1; }
+.pick__body > p { margin: 0; }
+.pick__name { font-weight: 700; line-height: 1.35; font-size: 1rem; }
+.pick__name a { color: var(--ink); text-decoration: none; }
+.pick__name a:hover { color: var(--peach-deep); }
+.pick__note { color: var(--soft); font-size: .93rem; line-height: 1.45; }
+.pick__buy { margin-top: auto !important; padding-top: .5rem; }
+.prose .pick__btn, .pick__btn { display: inline-block; padding: .65rem 1rem .55rem; background: var(--peach); color: #fff !important; text-decoration: none; font: 600 .72rem/1 var(--type, inherit); letter-spacing: .12em; text-transform: uppercase; border-radius: 2px; }
+.pick__btn:hover { background: var(--peach-deep); }
+@media (prefers-color-scheme: dark) { .pick__img, .pick__img--photo { background: #fff; } }
+@media (max-width: 520px) { .pick__body { padding: .7rem .75rem .8rem; } .pick__name { font-size: .92rem; } .pick__note { display: none; } .prose .pick__btn, .pick__btn { padding: .6rem .7rem .5rem; font-size: .64rem; letter-spacing: .08em; } }

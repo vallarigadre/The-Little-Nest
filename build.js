@@ -117,7 +117,7 @@ function loadPosts() {
       const section = sectionFor(data.category || guessSection(body));
 
       body = stripEmDashes(body);
-      const html = renderProducts(inlinePhotos(processLinks(marked.parse(body))))
+      const html = shopCards(renderProducts(inlinePhotos(processLinks(marked.parse(body)))))
         .replace(/^\s*<p><em>([^<]*Amazon Associate[^<]*)<\/em><\/p>/i, '<p class="disclosure">$1</p>');
       const text = html.replace(/<[^>]+>/g, " ");
       const words = text.split(/\s+/).filter(Boolean).length;
@@ -165,6 +165,36 @@ function productCard(p, variant = "") {
   </div>
 </aside>`;
 }
+// "Shop the list" / "Shop the edit": turn the list into product cards with the official Amazon photo.
+// The ASIN comes from the link (/dp/ASIN) or, for short SiteStripe links, from asins.json.
+// The photo itself is loaded in the browser from /api/covers, so it always comes straight from Amazon.
+const ASINS = fs.existsSync(path.join(ROOT, "asins.json")) ? JSON.parse(fs.readFileSync(path.join(ROOT, "asins.json"), "utf8")) : {};
+function asinFor(href) {
+  const u = String(href || "").replace(/&amp;/g, "&");
+  const dp = u.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/);
+  if (dp) return dp[1];
+  return ASINS[u] || ASINS[u.split("?")[0]] || "";
+}
+function shopCards(html) {
+  return html.replace(/(<h2[^>]*>\s*Shop the (?:list|edit)\s*<\/h2>[\s\S]*?)<ul>([\s\S]*?)<\/ul>/i, (m, head, items) => {
+    const lis = items.match(/<li>[\s\S]*?<\/li>/g) || [];
+    const cards = lis.map((li) => {
+      const a = li.match(/<a href="([^"]+)"([^>]*)>([\s\S]*?)<\/a>/);
+      if (!a) return "";
+      const [, href, attrs, name] = a;
+      const plainName = name.replace(/<[^>]+>/g, "");
+      const note = li.replace(/<\/?li>/g, "").replace(a[0], "").replace(/^\s*[:,\u2013-]\s*/, "").trim();
+      const asin = asinFor(href);
+      return `<li class="pick">
+<a class="pick__img" href="${href}"${attrs}${asin ? ` data-asin="${asin}"` : ""} aria-hidden="true" tabindex="-1"><span class="pick__ph">${plainName}</span></a>
+<div class="pick__body"><p class="pick__name"><a href="${href}"${attrs}>${name}</a></p>${note ? `<p class="pick__note">${note}</p>` : ""}
+<p class="pick__buy"><a class="pick__btn" href="${href}"${attrs}>See it on Amazon</a></p></div>
+</li>`;
+    }).join("\n");
+    return `${head}<ul class="picks">\n${cards}\n</ul>`;
+  });
+}
+
 function renderProducts(html) {
   return html.replace(/<p>\s*\{\{\s*product:\s*([a-z0-9-]+)\s*\}\}\s*<\/p>/gi, (m, id) => productCard(PRODUCTS[id]) || "");
 }
@@ -293,6 +323,7 @@ ${body}
     <p class="foot__fine">As an Amazon Associate I earn from qualifying purchases. &copy; ${new Date().getFullYear()} ${esc(site.name)}</p>
   </div>
 </footer>
+<script>(function(){var c=document.querySelectorAll(".pick__img[data-asin]");if(!c.length||!window.fetch)return;var a=[];c.forEach(function(e){a.indexOf(e.dataset.asin)<0&&a.push(e.dataset.asin)});fetch("/api/covers?asins="+a.slice(0,40).join(",")).then(function(r){return r.ok?r.json():{}}).then(function(m){c.forEach(function(e){var u=m[e.dataset.asin];if(!u)return;var i=new Image();i.alt="";i.onload=function(){e.innerHTML="";e.appendChild(i);e.classList.add("pick__img--photo")};i.src=u})})["catch"](function(){})})();</script>
 </body>
 </html>`;
 }
