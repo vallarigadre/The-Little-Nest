@@ -89,7 +89,7 @@ New toys can feel exciting and overwhelming at the same time. A few simple habit
 
 Looking for a small, screen-free gift or stocking stuffer to go with the toys? My Christmas Toddler Activity Book is 29 printable pages of tracing, matching and counting, and it is ready to print the minute you buy it.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Shop the list
 

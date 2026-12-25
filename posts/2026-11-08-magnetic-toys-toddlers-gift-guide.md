@@ -76,7 +76,7 @@ At 3, many more magnetic toys open up, including the magnet tiles everyone is ta
 
 Want a small, screen-free gift to tuck in beside the magnet toys? My Christmas Toddler Activity Book is full of simple tracing, matching and counting pages, one task per page, and you can print it the minute you buy it.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Shop the list
 

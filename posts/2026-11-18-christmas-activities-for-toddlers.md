@@ -84,7 +84,7 @@ Some of the best moments of the season are slow ones. These are perfect for the 
 
 If that last idea sounds like your evenings, I made something to help. My Christmas Toddler Activity Book puts this kind of calm, one-task-per-page play into a printable book you can pull out any December day.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Christmas activities by age
 

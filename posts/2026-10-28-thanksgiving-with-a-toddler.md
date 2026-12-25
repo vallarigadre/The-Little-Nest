@@ -111,7 +111,7 @@ The hour before the meal is often the hardest part. Everyone is busy, the kitche
 
 And once the pie is gone, Christmas is next. If you want a calm way to fill the waiting days, my Christmas Toddler Activity Book has one simple, five-minute page for each quiet moment.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Shop the list
 

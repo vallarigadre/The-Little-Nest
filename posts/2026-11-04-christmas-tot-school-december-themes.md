@@ -96,7 +96,7 @@ A note on December days: if tot school slips because of a visit, a nap or a melt
 
 Want something ready for those quiet five-minute moments? My Christmas Toddler Activity Book has 29 print-at-home pages of Christmas tracing, matching and counting, with one simple task per page.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Your December supply checklist
 

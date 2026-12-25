@@ -113,7 +113,7 @@ Some of the sweetest December memories happen on the in-between days: a slow mor
 
 If you would like a few ready to grab, my Christmas Toddler Activity Book gives you pages to print and pull out whenever you need five peaceful minutes together.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Shop the list
 

@@ -106,7 +106,7 @@ Every holiday has those in-between moments: waiting for dinner, sitting in a rel
 
 If you would like something ready to go, my Christmas activity book was made for exactly these calm little pockets of time.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Shop the list
 

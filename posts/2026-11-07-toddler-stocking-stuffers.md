@@ -86,7 +86,7 @@ Some of the most loved stocking stuffers cost nothing at all. A few gentle ideas
 
 Want a little something in the stocking that keeps them happily busy on Christmas morning? My Christmas Toddler Activity Book is a printable you can print at home tonight, with one simple tracing, matching or counting task on each page.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Shop the list
 

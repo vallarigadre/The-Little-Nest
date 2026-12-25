@@ -64,7 +64,7 @@ These two are labeled ages 3 and up because of their smaller pieces, so save the
 
 Want a few more learning moments ready for December? My Christmas activity book has simple pages you can print and pull out on cozy afternoons.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## How to make learning gifts feel like play
 

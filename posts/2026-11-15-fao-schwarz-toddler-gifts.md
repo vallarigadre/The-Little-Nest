@@ -79,7 +79,7 @@ A simple tip: don't put every new gift out on Christmas Day. Choose one or two, 
 
 The days around Christmas can be busy, and sometimes what helps most is something calm and small to reach for while dinner is in the oven. My Christmas Toddler Activity Book gives you simple pages to print and pull out whenever you need five peaceful minutes together.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Shop the list
 

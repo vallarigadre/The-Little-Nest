@@ -139,7 +139,7 @@ After the story, a calm table activity can fill the rest of the wait while the t
 
 Want something ready to grab for those in-between minutes? My Christmas Toddler Activity Book has 29 print-at-home pages of Christmas tracing, matching and counting, one simple task per page.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Shop the list
 

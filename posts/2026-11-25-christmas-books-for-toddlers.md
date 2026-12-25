@@ -83,7 +83,7 @@ Most of all, keep it relaxed. Some nights your toddler will want five books. Som
 
 Want something to go with all this cozy reading? My Christmas Toddler Activity Book has simple holiday tracing, matching and counting pages for the quiet moments between stories.
 
-{{product:christmas-activity-book}}
+{{product:activity-cards-100}}
 
 ## Shop the list
 
