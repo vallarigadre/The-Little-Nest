@@ -186,7 +186,7 @@ function shopCards(html) {
       const note = li.replace(/<\/?li>/g, "").replace(a[0], "").replace(/^\s*[:,\u2013-]\s*/, "").trim();
       const asin = asinFor(href);
       return `<li class="pick">
-<a class="pick__img" href="${href}"${attrs}${asin ? ` data-asin="${asin}"` : ""} aria-hidden="true" tabindex="-1"><span class="pick__ph">${plainName}</span></a>
+<a class="pick__img" href="${href}"${attrs}${asin ? ` data-asin="${asin}"` : /^https:\/\/(link\.amazon|amzn\.to|a\.co)\//.test(href) ? ` data-link="${href}"` : ""} aria-hidden="true" tabindex="-1"><span class="pick__ph">${plainName}</span></a>
 <div class="pick__body"><p class="pick__name"><a href="${href}"${attrs}>${name}</a></p>${note ? `<p class="pick__note">${note}</p>` : ""}
 <p class="pick__buy"><a class="pick__btn" href="${href}"${attrs}>See it on Amazon</a></p></div>
 </li>`;
@@ -323,7 +323,7 @@ ${body}
     <p class="foot__fine">As an Amazon Associate I earn from qualifying purchases. &copy; ${new Date().getFullYear()} ${esc(site.name)}</p>
   </div>
 </footer>
-<script>(function(){var c=document.querySelectorAll(".pick__img[data-asin]");if(!c.length||!window.fetch)return;var a=[];c.forEach(function(e){a.indexOf(e.dataset.asin)<0&&a.push(e.dataset.asin)});fetch("/api/covers?asins="+a.slice(0,40).join(",")).then(function(r){return r.ok?r.json():{}}).then(function(m){c.forEach(function(e){var u=m[e.dataset.asin];if(!u)return;var i=new Image();i.alt="";i.onload=function(){e.innerHTML="";e.appendChild(i);e.classList.add("pick__img--photo")};i.src=u})})["catch"](function(){})})();</script>
+<script>(function(){var c=document.querySelectorAll(".pick__img[data-asin],.pick__img[data-link]");if(!c.length||!window.fetch)return;var a=[],l=[];c.forEach(function(e){var x=e.dataset.asin,y=e.dataset.link;if(x&&a.indexOf(x)<0)a.push(x);if(!x&&y&&l.indexOf(y)<0)l.push(y)});fetch("/api/covers?asins="+a.slice(0,40).join(",")+(l.length?"&links="+l.slice(0,20).map(encodeURIComponent).join(","):"")).then(function(r){return r.ok?r.json():{}}).then(function(m){c.forEach(function(e){var u=e.dataset.asin?m[e.dataset.asin]:m["link:"+e.dataset.link];if(!u)return;var i=new Image();i.alt="";i.onload=function(){e.innerHTML="";e.appendChild(i);e.classList.add("pick__img--photo")};i.src=u})})["catch"](function(){})})();</script>
 </body>
 </html>`;
 }

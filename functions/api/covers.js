@@ -72,10 +72,39 @@ async function getItems(token, batch, info) {
   return found;
 }
 
+// Short SiteStripe links (link.amazon, amzn.to, a.co) hide the ASIN: follow their redirect once and
+// remember the answer, so every new post's "Shop the list" gets its photos without anyone typing ASINs.
+const SHORT = /^https:\/\/(link\.amazon|amzn\.to|a\.co)\/[A-Za-z0-9\/_-]{3,40}$/;
+async function resolveShort(db, link) {
+  if (db) {
+    await db.prepare(`CREATE TABLE IF NOT EXISTS shortlinks (link TEXT PRIMARY KEY, asin TEXT, fetched INTEGER NOT NULL)`).run();
+    const row = await db.prepare(`SELECT asin, fetched FROM shortlinks WHERE link = ?`).bind(link).first();
+    if (row && (row.asin || Date.now() - row.fetched < MISS_MS)) return row.asin || "";
+  }
+  let url = link, asin = "";
+  for (let hop = 0; hop < 4 && !asin; hop++) {
+    const r = await fetch(url, { method: "GET", redirect: "manual", headers: { "user-agent": "Mozilla/5.0 (compatible; TheLittleNest/1.0)" } });
+    const loc = r.headers.get("location") || "";
+    const m = (loc || url).match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})/);
+    if (m) asin = m[1];
+    if (!loc) break;
+    url = new URL(loc, url).toString();
+  }
+  if (db) await db.prepare(`INSERT OR REPLACE INTO shortlinks (link, asin, fetched) VALUES (?, ?, ?)`).bind(link, asin, Date.now()).run();
+  return asin;
+}
+
 export async function onRequestGet({ request, env }) {
   const url = new URL(request.url);
   const debug = url.searchParams.get("debug") === "1";
-  const asins = [...new Set((url.searchParams.get("asins") || "").split(",").map((s) => s.trim().toUpperCase()).filter((a) => ASIN.test(a)))].slice(0, 40);
+  // links=: short links whose ASIN the page doesn't know; the answer's "links" maps each link to its ASIN.
+  const links = [...new Set((url.searchParams.get("links") || "").split(",").map((s) => s.trim()).filter((l) => SHORT.test(l)))].slice(0, 20);
+  const linkAsin = {};
+  for (const l of links) {
+    try { const a = await resolveShort(env.DB, l); if (a) linkAsin[l] = a; } catch (e) { console.error("short link", l, e); }
+  }
+  const asins0 = [...new Set((url.searchParams.get("asins") || "").split(",").map((s) => s.trim().toUpperCase()).filter((a) => ASIN.test(a)))];
+  const asins = [...new Set([...asins0, ...Object.values(linkAsin)])].slice(0, 40);
   const out = {};
   const info = { configured: !!(env.AMAZON_CREDENTIAL_ID && env.AMAZON_CREDENTIAL_SECRET), cached: 0, fetched: 0, errors: [] };
   // debug=1&fresh=1 skips the cache and shows Amazon's raw answer, for troubleshooting.
@@ -124,7 +153,8 @@ export async function onRequestGet({ request, env }) {
     info.errors.push(String(e && e.message ? e.message : e).slice(0, 400));
     console.error("covers failed", e);
   }
-  const body = debug ? { covers: out, info } : out;
+  if (links.length) { for (const [l, a] of Object.entries(linkAsin)) if (out[a]) out["link:" + l] = out[a]; }
+  const body = debug ? { covers: out, links: linkAsin, info } : out;
   return new Response(JSON.stringify(body), {
     headers: { "Content-Type": "application/json", "Cache-Control": debug ? "no-store" : "public, max-age=3600" },
   });
