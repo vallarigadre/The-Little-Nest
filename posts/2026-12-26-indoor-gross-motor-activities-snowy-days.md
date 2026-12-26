@@ -2,7 +2,6 @@
 title: "Indoor gross motor activities for toddlers on snowy days: 15 ideas to burn energy"
 subtitle: "Calm, low-prep ways to help your toddler climb, crawl, balance and jump while the snow keeps you inside."
 date: 2026-12-26
-draft: true
 category: Play
 description: "Easy indoor gross motor activities for toddlers on snowy days: crawling, balancing, throwing and dancing ideas with age tweaks, safety tips and a sample day."
 tags: [gross motor activities toddlers, indoor activities toddlers, snow day toddler, toddler obstacle course, screen-free toddler activities, montessori movement]
