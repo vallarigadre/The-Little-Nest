@@ -7,6 +7,8 @@ Hello! I'm Vallari, the mom behind The Little Nest. I read every message, and I'
 
 Write to me about a post or an activity, a question about one of the printables, a collaboration or brand idea, or a privacy request.
 
+You can email me directly at [thelittlenestblog@gmail.com](mailto:thelittlenestblog@gmail.com), or use the form below.
+
 <form id="contact-form" class="contact-form" method="POST" action="/api/contact">
   <p class="contact-form__error" hidden>Please check your email address and write a short message, then try again.</p>
   <label>Your name<input type="text" name="name" autocomplete="name" maxlength="120"></label>
