@@ -53,6 +53,10 @@ Balance is quietly one of the most important skills of the toddler years. It als
 - **Freeze dance.** Play a song, dance, then freeze when it stops. Try freezing like a tree, a flamingo or a snowman. This builds balance and listening skills at once.
 - **Animal walks.** Waddle like a penguin, stomp like an elephant, hop like a bunny. Toddlers love being silly, and you get to join in.
 
+Running out of ideas by the third snow day? My 100 Screen-Free Activity Cards give you calm, no-prep play ideas sorted by age, so you always know what to try next.
+
+{{product:activity-cards-100}}
+
 ## Throwing, pushing and carrying
 
 Big arm and whole-body work builds strength and coordination, and it burns plenty of energy too.
@@ -112,10 +116,6 @@ Here is one easy rhythm to borrow. Mix, match or shorten it.
 
 If it is a rough day, that is fine too. Even one or two of these activities makes a difference, and nobody needs a full schedule to survive the snow.
 
-Want these ideas ready to grab? My free activity cards turn easy indoor ideas into 20 printable cards you can keep by the door, including a section on movement.
-
-{{product:activity-cards}}
-
 ## Shop the list
 
 Here are the products mentioned above, all in one place:
@@ -132,6 +132,10 @@ Here are the products mentioned above, all in one place:
 ## A little movement goes a long way
 
 A snow day does not have to be a long one. With a few cushions, a roll of tape and a good song, you can turn the living room into a place where your toddler runs, climbs and giggles, and still keep the day calm. If you are looking for cozy ideas for the weeks ahead, you may enjoy my [January tot school themes for toddlers](/posts/january-tot-school-themes-winter-toddlers/), and the free activity cards are there too if you want them handy.
+
+Want these ideas ready to grab? My free activity cards turn easy indoor ideas into 20 printable cards you can keep by the door.
+
+{{product:activity-cards}}
 
 Want more gentle ideas like these? Join the free Nest Notes letter at the bottom of the page.
 
