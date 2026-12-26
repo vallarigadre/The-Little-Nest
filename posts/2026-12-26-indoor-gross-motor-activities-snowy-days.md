@@ -36,8 +36,8 @@ Health groups generally encourage lots of active play for toddlers across the da
 This is the heart of snow day play. Obstacle courses sound fancy, but for a toddler it is simply a path with a few things to go over, under and through.
 
 - **Pillow mountain.** Stack a few couch cushions on the rug and let your toddler climb up and slide or tumble down. Keep it low and stay beside them.
-- **Tunnel time.** Drape a blanket over two chairs, or use a pop-up tunnel like the [Tiny Land Kids Play Tunnel](https://www.amazon.com/dp/B0CYBPBLX3?tag=creativedi03c-20) for crawling through. Roll a ball in one end and let your toddler chase it out the other.
-- **Soft climbing blocks.** Foam blocks such as the [Tiny Land Soft Foam Climbing Blocks](https://www.amazon.com/dp/B0FPM9CQM7?tag=creativedi03c-20) can become stairs, a bridge or a little hill. Always supervise closely and follow the age label.
+- **Tunnel time.** Drape a blanket over two chairs, or use a pop-up tunnel like the [Tiny Land Kids Play Tunnel](https://link.amazon/B06VH9Uia) for crawling through. Roll a ball in one end and let your toddler chase it out the other.
+- **Soft climbing blocks.** Foam blocks such as the [Tiny Land Soft Foam Climbing Blocks](https://link.amazon/B05x166lt) can become stairs, a bridge or a little hill. Always supervise closely and follow the age label.
 - **Under and over.** String a ribbon or scarf between two chairs at crawling height and invite your toddler to go under it. For older toddlers, lay a rolled towel on the floor to step over.
 - **Follow the path.** Use painter's tape to make a long line, a zigzag or a spiral on the floor. Walk it forward, tiptoe, or crawl along it like a bear.
 
@@ -47,9 +47,9 @@ This is the heart of snow day play. Obstacle courses sound fancy, but for a todd
 
 Balance is quietly one of the most important skills of the toddler years. It also happens to be calming, which makes it a nice middle-of-the-day activity.
 
-- **Stepping stones.** Place a few cushions or flat pillows in a line like stepping stones. Hold a hand for 1 year olds, and let 2 and 3 year olds hop from one to the next. A set like the [COSYLAND Wooden Balance Beam and Stepping Stones](https://www.amazon.com/dp/B0DFHC73C4?tag=creativedi03c-20), which is listed for ages 18 months and up, gives you a ready-made version.
+- **Stepping stones.** Place a few cushions or flat pillows in a line like stepping stones. Hold a hand for 1 year olds, and let 2 and 3 year olds hop from one to the next. A set like the [COSYLAND Wooden Balance Beam and Stepping Stones](https://link.amazon/B0ilUqXIR), which is listed for ages 18 months and up, gives you a ready-made version.
 - **Tape-line walking.** Walk heel to toe along a line of tape, holding a stuffed animal. It is surprisingly hard and surprisingly satisfying.
-- **Rock and wobble.** A gentle rocker, such as this [wooden wobble balance board](https://www.amazon.com/dp/B08LVV4MMF?tag=creativedi03c-20), invites sitting, rocking and eventually standing. Check the age label and supervise closely, and keep it on a rug or soft surface.
+- **Rock and wobble.** A gentle rocker, such as this [wooden wobble balance board](https://link.amazon/B0bp6SHBb), invites sitting, rocking and eventually standing. Check the age label and supervise closely, and keep it on a rug or soft surface.
 - **Freeze dance.** Play a song, dance, then freeze when it stops. Try freezing like a tree, a flamingo or a snowman. This builds balance and listening skills at once.
 - **Animal walks.** Waddle like a penguin, stomp like an elephant, hop like a bunny. Toddlers love being silly, and you get to join in.
 
@@ -57,10 +57,10 @@ Balance is quietly one of the most important skills of the toddler years. It als
 
 Big arm and whole-body work builds strength and coordination, and it burns plenty of energy too.
 
-- **Bean bag toss.** Toss soft bean bags into a laundry basket or a bucket. A set like the [RaboSky Mini Bean Bags](https://www.amazon.com/dp/B08FM3NWMV?tag=creativedi03c-20) works well, but check the age label and supervise, since fillings can be a hazard if a bag opens. Rolled-up socks make a free alternative.
+- **Bean bag toss.** Toss soft bean bags into a laundry basket or a bucket. A set like the [RaboSky Mini Bean Bags](https://link.amazon/B0eBECpjy) works well, but check the age label and supervise, since fillings can be a hazard if a bag opens. Rolled-up socks make a free alternative.
 - **Snowball fight, indoors.** Crumple scrap paper or use rolled-up socks as "snowballs" and toss them into a box. No cold hands required.
-- **Push and pull.** Toddlers love a job. Let your 1 year old push a wooden walker such as the [labebe Wooden Learning Walker](https://www.amazon.com/dp/B08P2N594Z?tag=creativedi03c-20) down a hallway, or fill a small laundry basket with soft toys for your 2 year old to carry across the house.
-- **Scarf play.** Toss lightweight scarves in the air and watch them float down. A bundle like the [Covelico Play Scarves](https://www.amazon.com/dp/B0CZ76ZDDB?tag=creativedi03c-20) is lovely for reaching, jumping and dancing. Supervise, and keep scarves away from necks.
+- **Push and pull.** Toddlers love a job. Let your 1 year old push a wooden walker such as the [labebe Wooden Learning Walker](https://link.amazon/B04eij0Ya) down a hallway, or fill a small laundry basket with soft toys for your 2 year old to carry across the house.
+- **Scarf play.** Toss lightweight scarves in the air and watch them float down. A bundle like the [Covelico Play Scarves](https://link.amazon/B0eeip92U) is lovely for reaching, jumping and dancing. Supervise, and keep scarves away from necks.
 - **Cardboard box drive.** A large box becomes a car, a boat or a sled. Slide your toddler gently across a smooth floor, or let them push the box with their hands.
 
 ## Movement games with music and stories
@@ -68,7 +68,7 @@ Big arm and whole-body work builds strength and coordination, and it burns plent
 Sometimes the best gross motor play is just a song and a good book.
 
 - **Dance party.** Pick three upbeat songs and dance in your socks. Pretend to be snowflakes swirling, then settle down slowly for a quiet last song.
-- **Action rhymes.** Sing "Head, Shoulders, Knees and Toes" faster each time. The board book [Head, Shoulders, Knees and Toes](https://www.amazon.com/dp/139820403X?tag=creativedi03c-20) is a sweet way to read and move together.
+- **Action rhymes.** Sing "Head, Shoulders, Knees and Toes" faster each time. The board book [Head, Shoulders, Knees and Toes](https://link.amazon/B03XH9hfD) is a sweet way to read and move together.
 - **Copycat.** Make a movement and let your toddler copy it: reach up high, touch your toes, jump twice. Then swap, and let them lead.
 - **Yoga animals.** Try a simple cat, cow or downward dog together. Keep it playful, not perfect.
 
@@ -120,14 +120,14 @@ Want these ideas ready to grab? My free activity cards turn easy indoor ideas in
 
 Here are the products mentioned above, all in one place:
 
-- [Tiny Land Kids Play Tunnel](https://www.amazon.com/dp/B0CYBPBLX3?tag=creativedi03c-20): a pop-up crawling tunnel with a storage bag.
-- [Tiny Land Soft Foam Climbing Blocks](https://www.amazon.com/dp/B0FPM9CQM7?tag=creativedi03c-20): a 6-piece soft foam set for climbing and building.
-- [COSYLAND Wooden Balance Beam and Stepping Stones](https://www.amazon.com/dp/B0DFHC73C4?tag=creativedi03c-20): a balance set listed for ages 18 months and up.
-- [Wooden wobble balance board](https://www.amazon.com/dp/B08LVV4MMF?tag=creativedi03c-20): a Montessori-style rocker for older toddlers, with supervision.
-- [RaboSky Mini Bean Bags](https://www.amazon.com/dp/B08FM3NWMV?tag=creativedi03c-20): soft bags for tossing games.
-- [labebe Wooden Learning Walker](https://www.amazon.com/dp/B08P2N594Z?tag=creativedi03c-20): a push and pull walker for 1 to 3 year olds.
-- [Covelico Play Scarves](https://www.amazon.com/dp/B0CZ76ZDDB?tag=creativedi03c-20): light scarves for floating, dancing and reaching.
-- [Head, Shoulders, Knees and Toes board book](https://www.amazon.com/dp/139820403X?tag=creativedi03c-20): a singalong book to read and move together.
+- [Tiny Land Kids Play Tunnel](https://link.amazon/B06VH9Uia): a pop-up crawling tunnel with a storage bag.
+- [Tiny Land Soft Foam Climbing Blocks](https://link.amazon/B05x166lt): a 6-piece soft foam set for climbing and building.
+- [COSYLAND Wooden Balance Beam and Stepping Stones](https://link.amazon/B0ilUqXIR): a balance set listed for ages 18 months and up.
+- [Wooden wobble balance board](https://link.amazon/B0bp6SHBb): a Montessori-style rocker for older toddlers, with supervision.
+- [RaboSky Mini Bean Bags](https://link.amazon/B0eBECpjy): soft bags for tossing games.
+- [labebe Wooden Learning Walker](https://link.amazon/B04eij0Ya): a push and pull walker for 1 to 3 year olds.
+- [Covelico Play Scarves](https://link.amazon/B0eeip92U): light scarves for floating, dancing and reaching.
+- [Head, Shoulders, Knees and Toes board book](https://link.amazon/B03XH9hfD): a singalong book to read and move together.
 
 ## A little movement goes a long way
 
