@@ -45,7 +45,7 @@ Breakfast is the easiest meal to make special, because a heart can be made in th
 - **Heart toast with a pink smear.** Cut soft bread with a heart cutter and spread with cream cheese or a thin layer of mashed raspberries (sieve out the seeds for younger toddlers). Save the crusts for your own toast.
 - **Heart pancakes.** Use a mini heart cutter on a cooked pancake, or pour batter into a squeeze bottle and draw hearts on the pan. Serve with mashed berries for dipping rather than syrup.
 - **Pink yogurt bowl.** Stir mashed strawberries or raspberries into plain yogurt for a naturally pink color. Check the label if your pediatrician has asked you to watch added sugar.
-- **Banana oat heart muffins.** Mash a ripe banana with oats and an egg, bake in a heart muffin pan, and freeze extras for quick breakfasts. A silicone pan like the [DiQiRenQin heart-shaped muffin pan](https://www.amazon.com/dp/B0FXRWDXPQ?tag=creativedi03c-20) makes it easy to pop them out whole.
+- **Banana oat heart muffins.** Mash a ripe banana with oats and an egg, bake in a heart muffin pan, and freeze extras for quick breakfasts. A silicone pan like the [DiQiRenQin heart-shaped muffin pan](https://link.amazon/B0iqlaaCW) makes it easy to pop them out whole.
 - **Heart-shaped waffle or egg.** Cut a soft cooked egg or waffle with a cutter, or use a mold in the pan.
 
 If breakfast is a daily struggle in your house, my [easy toddler snacks for busy days](/posts/easy-toddler-snacks-busy-days/) has a no-cook list that pairs well with these.
@@ -64,7 +64,7 @@ These are the ones you can do in five minutes with a cutter and a cutting board.
 - **Sweet potato hearts.** Roast thin slices until tender and cut with a cutter while they are still soft.
 - **Heart "toast bites" with avocado.** Mash avocado on soft toast, then cut into little hearts.
 
-A few tools really do make this faster. A mini set like the [stainless steel mini heart cutter set](https://www.amazon.com/dp/B07R4CDR4P?tag=creativedi03c-20) handles cheese, melon and pancakes, while a sandwich set such as the [8-shape sandwich cutters with silicone cups](https://www.amazon.com/dp/B07YHJLY8C?tag=creativedi03c-20) covers bread and lunch. Wash and store the cutters away from little hands, since the edges can be sharp.
+A few tools really do make this faster. A mini set like the [stainless steel mini heart cutter set](https://link.amazon/B0i11r3vD) handles cheese, melon and pancakes, while a sandwich set such as the [8-shape sandwich cutters with silicone cups](https://link.amazon/B0eI2qAQB) covers bread and lunch. Wash and store the cutters away from little hands, since the edges can be sharp.
 
 ## A simple Valentine's lunch plate
 
@@ -75,7 +75,7 @@ Lunch can be a plain, familiar plate with one heart on it. Here is a formula tha
 3. **Add a veggie:** soft cooked carrot or sliced cucumber hearts.
 4. **Add one familiar favorite,** so the plate never feels like a test.
 
-Serve it on a plate that makes the mealtime feel a little cozy. A silicone suction plate such as the [Spoondrift heart-shaped suction plate](https://www.amazon.com/dp/B0CCVD8RSM?tag=creativedi03c-20) keeps things from sliding off the table, and the heart shape fits the theme without any extra work.
+Serve it on a plate that makes the mealtime feel a little cozy. A silicone suction plate such as the [Spoondrift heart-shaped suction plate](https://link.amazon/B0hDcvGEH) keeps things from sliding off the table, and the heart shape fits the theme without any extra work.
 
 Waiting for lunch to be ready? Little hands often do better with something to do. My free Busy Book Starter Pages are a calm, no-prep way to fill those last few minutes at the table.
 
@@ -121,12 +121,12 @@ You do not have to do all of these. Pick the days that feel doable.
 
 ## Shop the list
 
-- **[DiQiRenQin heart-shaped silicone muffin pan](https://www.amazon.com/dp/B0FXRWDXPQ?tag=creativedi03c-20):** A 12-cup silicone pan for baking mini muffins and egg bites in heart shapes.
-- **[Mini heart cutter set, stainless steel](https://www.amazon.com/dp/B07R4CDR4P?tag=creativedi03c-20):** Four sizes for cheese, melon, pancakes and soft bread.
-- **[Sandwich cutters for kids with silicone cups](https://www.amazon.com/dp/B07YHJLY8C?tag=creativedi03c-20):** Eight shapes including hearts, handy for lunches all year.
-- **[Spoondrift silicone suction heart plate](https://www.amazon.com/dp/B0CCVD8RSM?tag=creativedi03c-20):** A heart-shaped plate that stays put on the table.
-- **[Hug Kiss Love lift-a-flap board book](https://www.amazon.com/dp/1680522736?tag=creativedi03c-20):** A sweet, sturdy read for snuggling after snack time.
-- **[Babies Love Valentines lift-a-flap board book](https://www.amazon.com/dp/1680521497?tag=creativedi03c-20):** Another cozy Valentine's board book for little hands.
+- **[DiQiRenQin heart-shaped silicone muffin pan](https://link.amazon/B0iqlaaCW):** A 12-cup silicone pan for baking mini muffins and egg bites in heart shapes.
+- **[Mini heart cutter set, stainless steel](https://link.amazon/B0i11r3vD):** Four sizes for cheese, melon, pancakes and soft bread.
+- **[Sandwich cutters for kids with silicone cups](https://link.amazon/B0eI2qAQB):** Eight shapes including hearts, handy for lunches all year.
+- **[Spoondrift silicone suction heart plate](https://link.amazon/B0hDcvGEH):** A heart-shaped plate that stays put on the table.
+- **[Hug Kiss Love lift-a-flap board book](https://link.amazon/B02tYw1LX):** A sweet, sturdy read for snuggling after snack time.
+- **[Babies Love Valentines lift-a-flap board book](https://link.amazon/B06atrD7z):** Another cozy Valentine's board book for little hands.
 
 ## A sweet, simple Valentine's
 
