@@ -2,7 +2,6 @@
 title: "Valentine's snacks for toddlers: easy heart-shaped ideas (no candy needed)"
 subtitle: "Simple, toddler-safe heart snacks for breakfast, lunch and snack time, with safe cutting tips by age and a sample Valentine's week."
 date: 2026-12-30
-draft: true
 category: Meals
 description: "Easy Valentine's snacks for toddlers: heart-shaped breakfasts, fruit and lunch ideas, safe cutting tips by age, and a simple sample week. No candy needed."
 tags: [valentine's snacks for toddlers, toddler valentine's day food, heart shaped snacks, toddler snack ideas, toddler breakfast ideas, valentine's day toddler, toddler meals]
