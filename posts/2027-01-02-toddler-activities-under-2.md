@@ -2,7 +2,6 @@
 title: "Toddler activities under 2: 25 easy ideas to play at home"
 subtitle: "Calm, low-prep play for babies and toddlers from 6 to 24 months, using things you already have."
 date: 2027-01-02
-draft: true
 category: Play
 description: "25 easy toddler activities under 2 to do at home, sorted by age from 6 to 24 months, with safety notes, gentle product picks and a sample day of play."
 tags: [toddler activities under 2, activities for 1 year olds, screen-free play, montessori at home, baby play ideas, indoor activities toddlers]
